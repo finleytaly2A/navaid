@@ -1,0 +1,55 @@
+const tour = [
+  ['satellite', 'Satellite view', 'Plot a route over Kenya.', 'Open Map and choose Plan a Route. Satellite imagery is the online default. Turn on the pencil and tap two points to create a practice leg. Drag a custom point to change the track.', 'A two-point route over satellite imagery of Kenya with airspace boundaries'],
+  ['offline', 'Offline map', 'Compare the offline map.', 'Switch to Offline Kenya map in Layers. Find the same two points on the simplified map and follow the airspace boundaries across your route.', 'The planned route on the offline Kenya map'],
+  ['planner', 'Route planner', 'Test a different wind.', 'Pull out the left panel and open Aircraft & wind. Choose an aircraft and enter the direction the wind comes from. Compare the estimated time with calm air.', 'Route planner with aircraft, wind, waypoints and estimated duration'],
+  ['weather', 'Airport weather', 'Read an airport report.', 'Search for Wilson (HKNW) and expand METAR & TAF. Check the observation age and forecast dates before opening the decoder. Watch for expired forecasts.', 'Wilson airport details with an older observation and an expired forecast'],
+  ['navlog', 'Navigation log', 'Review each leg.', 'Select Navlog & export and expand Pre-flight briefing. These custom points have no airport reports. Compare the courses in the table, then export a PDF or GPX file.', 'NavAid navigation log with the pre-flight briefing open for two custom waypoints']
+];
+const byId = id => document.getElementById(id);
+let current = 0;
+
+function showStep(index) {
+  const [file, caption, title, text, description] = tour[index];
+  current = index;
+  byId('step-count').textContent = 'App tour  /  0' + (index + 1) + ' of 0' + tour.length;
+  byId('step-title').textContent = title;
+  byId('instruction').textContent = text;
+  byId('caption').textContent = caption;
+  const screen = byId('screen');
+  if (screen) {
+    screen.alt = description;
+    screen.src = './screens/' + file + '.png';
+    document.querySelector('.phone').href = screen.src;
+  }
+  byId('previous').disabled = index === 0;
+  byId('next').textContent = index === tour.length - 1 ? 'Finish tour' : 'Next →';
+  [...byId('progress').children].forEach((button, i) => {
+    if (i === index) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+  });
+}
+
+tour.forEach((step, i) => {
+  const button = document.createElement('button');
+  button.setAttribute('aria-label', 'Step ' + (i + 1) + ' · ' + step[1]);
+  button.title = step[1];
+  button.onclick = () => showStep(i);
+  byId('progress').append(button);
+});
+
+function openTour(open) {
+  byId('intro').hidden = open;
+  byId('steps').hidden = !open;
+  showStep(0);
+  if (!open && !byId('screen')) byId('caption').textContent = 'Android preview';
+  const target = open ? byId('close-tour') : document.querySelector('#intro [data-start]');
+  target.focus({preventScroll:true});
+  byId('tour').scrollIntoView({block:'start'});
+}
+document.querySelectorAll('[data-start]').forEach(link => {
+  link.onclick = event => { event.preventDefault(); openTour(true); };
+});
+byId('previous').onclick = () => showStep(current - 1);
+byId('next').onclick = () => current === tour.length - 1 ? openTour(false) : showStep(current + 1);
+byId('close-tour').onclick = () => openTour(false);
+if (location.hash === '#tour') openTour(true);
