@@ -1,4 +1,5 @@
 const choice = document.querySelector('#choice');
+choice.disabled = false;
 function updateLesson() {
   const wind = Number(choice.value);
   const speed = 100 + wind;

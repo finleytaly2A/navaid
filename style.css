@@ -38,12 +38,11 @@ figure{position:relative;display:grid;justify-items:center;align-items:center}
 .phone{position:relative;width:clamp(235px,21vw,284px);border:7px solid #102338;outline:2px solid #51667b;overflow:hidden;border-radius:30px;background:#111e31;box-shadow:0 26px 45px -14px #12396077,0 5px 9px #13395322;cursor:zoom-in}
 .phone:focus-visible{outline:4px solid orange}
 .phone img{display:block;width:100%;height:auto}
-.phone.splash{cursor:default;aspect-ratio:9/18;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1976d2;color:white}
-.splash img{width:65%}
-.splash strong{font-size:clamp(1.35rem,2vw,1.9rem);letter-spacing:-.04em}
-.splash span{font-size:clamp(.7rem,1.1vw,.92rem)}
 figcaption{position:relative;color:#294d70;font-size:.7rem;letter-spacing:.07em;margin-top:24px}
 figcaption span{margin:0 .4rem;color:#6484a3}
+#map-credit{display:block;margin:.35rem auto 0;max-width:42ch;color:#395975;font:400 .72rem/1.45 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+#map-credit[hidden]{display:none}
+.hero figcaption{text-align:center;max-width:100%}
 .back{background:transparent;border:none;padding:0;margin:0 0 1.6rem}
 #progress{display:flex;gap:7px}
 #progress button{border:none;background:transparent;padding:12px 0;width:42px}
@@ -66,18 +65,18 @@ summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:.8rem
 footer{text-align:center;padding:2rem 5%}
 .site-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1rem}
 .site-links a{color:white}
-.info-page nav{display:flex;gap:1rem;justify-content:space-between}
-.info-page nav [aria-current]{color:var(--blue);text-decoration:underline}
+nav{gap:clamp(1rem,2.5vw,2rem)}
+nav [aria-current]{color:var(--blue);text-decoration:underline}
 .info-page h1{font-size:clamp(2rem,7vw,4.5rem)}
 .reading{width:min(740px,89%);margin:auto;padding:2.4rem 0;overflow-wrap:anywhere}
 .reading h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.03em;margin:2rem 0 .6rem}
 .reading h2:first-child{margin-top:0}
 .stories figure img{width:min(230px,80%);border-radius:18px;box-shadow:0 16px 44px #102a4338}
 .stories figcaption{margin-top:1.5rem;position:static}
-@media(max-width:570px){.info-page nav .brand{width:100%}}
-@media(max-width:780px){
+@media(max-width:720px){.info-page nav .brand{width:100%}}
+@media(max-width:800px){
   .brand{gap:8px}
-  .brand img{width:54px;height:54px}
+  .brand img{width:40px;height:40px}
   .hero,#wind-lesson{grid-template-columns:1fr;gap:2rem}
   nav{justify-content:space-between;gap:12px;padding:12px 0}
   nav a{font-size:.82rem}.outline{padding:.38rem .55rem}
@@ -90,8 +89,8 @@ footer{text-align:center;padding:2rem 5%}
   .actions a,.actions button{font-size:.86rem}
   .actions .button{padding:.8rem .9rem;gap:8px}
 }
-@media(max-width:570px){
-  nav{display:grid;grid-template-columns:repeat(6,1fr);column-gap:0}
+@media(max-width:720px){
+  nav,.info-page nav{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
   nav a{grid-column:span 2}
   .brand{grid-column:1/4}.outline{grid-column:4/7;grid-row:1;justify-self:end}
   nav a:nth-child(3){text-align:center}
@@ -104,4 +103,63 @@ footer{text-align:center;padding:2rem 5%}
   .note{font-size:.76rem}
   #steps .actions{gap:18px}
   .row{gap:6px;flex-wrap:wrap}
+}
+
+nav a,.site-links a,.back{min-height:44px;display:inline-flex;align-items:center}
+nav a:nth-child(3){justify-content:center}
+nav a:nth-child(4){justify-content:flex-end}
+nav .brand{justify-content:flex-start}
+#progress button{min-height:44px}
+#study-credit:not([hidden]){display:block;color:#274b68;font:400 .85rem/1.5 system-ui;letter-spacing:0;text-transform:none}
+.features,.lesson{display:grid;gap:clamp(1.5rem,4vw,4rem)}
+.features{grid-template-columns:repeat(3,1fr);margin-top:2.5rem}
+.features>div{border-top:3px solid #1976d2;padding-top:1.25rem}
+.features h3{font-size:1.4rem;letter-spacing:-.035em;margin:.55rem 0}
+.features p,.lesson p{color:#36536b}
+.features a,.lesson a,.jump a{font-weight:650}
+.lesson{grid-template-columns:1.6fr 1fr;align-items:center;max-width:960px}
+.lesson h2{font-size:clamp(1.9rem,3.4vw,2.65rem)}
+.lesson figcaption{font:400 .8rem/1.5 system-ui;text-align:center;letter-spacing:0;text-transform:none;max-width:36ch}
+.lesson .phone{width:min(215px,65vw)}
+.jump{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-top:1.5rem}
+.jump a{padding:.55rem .85rem;background:white;border:1px solid #8baac7;border-radius:8px;text-decoration:none}
+.jump a:hover{background:#eaf5ff;text-decoration:underline}
+.notice{border-left:4px solid #1976d2;padding-left:1rem}
+#sources{font-size:.92rem}
+#sources h2{font-size:1.65rem}
+#downloads{background:linear-gradient(100deg,#e8f4ff,#f7fbff);padding:clamp(1rem,4vw,3rem);border:0;border-radius:18px;overflow-wrap:anywhere}
+#faq{border:0}
+#faq details{max-width:none}
+.hero,.lesson,.features,.night,.stories,nav{overflow-wrap:anywhere}
+.hero>*,.lesson>*,.features>*,#wind-lesson>*{min-width:0}
+:focus-visible{outline:3px solid #07539c;outline-offset:3px}
+.night :focus-visible,footer :focus-visible{outline-color:#ffbb6a}
+@media(max-width:800px){
+  .features,.lesson{grid-template-columns:1fr}
+  .features{margin-top:1.5rem}
+  .lesson{gap:2rem}
+  .lesson figure{justify-self:center}
+  .lesson h2{margin-bottom:1rem}
+  .copy{max-width:100%}
+}
+@media(max-width:360px){
+  nav .outline{font-size:.76rem}
+  nav .brand{font-size:1.25rem}
+  .actions{gap:.65rem}
+}
+@media print{
+  header,footer,.jump,.skip,.actions,.chart{display:none}
+  .lesson{break-inside:avoid;grid-template-columns:2fr 1fr}
+  .lesson .phone{width:150px;box-shadow:none}
+}
+
+#downloads{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,32%);align-items:center;gap:2rem}
+#developer{text-align:center;border-left:1px solid #bdd4e9;padding-left:1.6rem}
+#developer h2{font-size:1.3rem;letter-spacing:-.03em;margin:0 0 1.25rem}
+#developer img{width:144px;height:160px;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:0 6px 18px #12396024}
+#developer figcaption{font:700 1.15rem/1.5 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none;margin:.75rem 0 .3rem}
+#developer a{display:inline-block;padding:.5rem;font-weight:600;font-size:.94rem}
+@media(max-width:800px){
+  #downloads{grid-template-columns:1fr}
+  #developer{border-left:none;border-top:1px solid #bdd4e9;padding:1.5rem 0 0}
 }

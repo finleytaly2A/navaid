@@ -9,24 +9,32 @@
 <link rel="stylesheet" href="./style.css">
 <script defer src="./lesson.js"></script>
 <script defer src="./tour.js"></script>
+<link rel="canonical" href="https://finleytaly2a.github.io/navaid/">
+<meta name="theme-color" content="#1976d2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NavAid">
+<meta property="og:title" content="NavAid | Flight planning for students in Kenya">
+<meta property="og:description" content="Tour NavAid, a flight planning app for students in Kenya. Practise building routes, reading weather reports and comparing winds.">
+<meta property="og:url" content="https://finleytaly2a.github.io/navaid/">
+<meta property="og:image" content="https://finleytaly2a.github.io/navaid/logo.png">
+<meta property="og:image:alt" content="NavAid aircraft logo">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header><nav aria-label="Main">
-<a class="brand" href="./index.html"><img src="./logo.png" alt="" width="64" height="64">NavAid</a>
-<a href="#tour" data-start>App tour</a><a href="#wind-lesson">Wind lesson</a><a href="./support.html">Support</a>
-<a class="outline" href="#downloads">Release status</a>
+<a class="brand" href="./index.html"><img src="./logo.png" alt="" width="48" height="48">NavAid</a>
+<a href="./index.html#features">Features</a><a href="./guide.html">User guide</a><a href="./support.html">Support</a><a class="outline" href="./index.html#downloads">Release status</a>
 </nav></header>
 <main id="content">
 <div class="sky">
 <section class="hero" id="tour" aria-label="NavAid app tour">
 <div class="copy">
 <div id="intro">
-<div class="tag"><span></span> Flight training · Kenya</div>
-<h1>Plan your flight<br><em>over Kenya.</em></h1>
-<p>Explore Kenyan airspace, plot a practice route and see how wind changes your flight time. Built for student pilots.</p>
-<div class="actions"><a class="button" href="#tour" data-start>Take the app tour <span aria-hidden="true">→</span></a><a href="#wind-lesson">Try the wind lesson</a></div>
-<div class="note">In development · For education and simulation only</div>
+<div class="tag"><span></span> For student pilots · Kenya</div>
+<h1>Plan a flight<br><em>over Kenya.</em></h1>
+<p>Plot a practice route on the satellite map. Explore Kenyan airspace and see how wind changes your flight time.</p>
+<div class="actions"><a class="button" href="./guide.html" data-start>Take the app tour <span aria-hidden="true">→</span></a><a href="./guide.html">Read the guide</a></div>
+<div class="note">Android in testing · Education and simulation only</div>
 </div>
 <div id="steps" hidden>
 <button class="back" id="close-tour">← Overview</button>
@@ -43,19 +51,28 @@
 <g stroke="#1976d2" stroke-width="4" fill="white"><circle cx="118" cy="406" r="7"/><circle cx="572" cy="137" r="7"/></g>
 <path fill="#1268bc" transform="translate(509 165) rotate(66) scale(1.2)" d="M0-24Q4-23 3-6L19 5V9L3 5 2 16 8 21V24L0 22 -8 24V21L-2 16 -3 5 -19 9V5L-3-6Q-4-23 0-24"/>
 </svg>
-<div class="phone splash">
-<img src="./logo.png" alt="" width="144" height="144">
-<strong>NavAid</strong><span>Your Aviation Companion</span>
-</div>
-<figcaption>App tour <span> / </span> <strong id="caption">Android preview</strong></figcaption>
+<a class="phone" href="./screens/satellite.png" target="_blank" rel="noopener" aria-label="Satellite map with simulated practice route. Open full size in a new tab"><img id="screen" src="./screens/satellite.png" alt="NavAid showing a simulated route from WP1 to WP2 over satellite imagery of Kenya" width="1080" height="2400" fetchpriority="high"></a>
+<figcaption>App preview <span> / </span> <strong id="caption">Satellite view</strong>
+<small id="map-credit">Simulated route · <a href="#sources">Map credits</a><br>© 2026 Esri and its licensors. All rights reserved.<br>Esri, Vantor, Earthstar Geographics and the GIS User Community</small>
+<small id="study-credit" hidden>Historical study example · <a href="#sources">Sources</a></small>
+</figcaption>
 </figure>
 </section></div>
+<section id="features">
+<div class="tag"><span></span> Inside NavAid</div>
+<h2>From airport search to flight log</h2>
+<div class="features">
+<div><div class="tag">01 / Explore</div><h3>Study an airport</h3><p>Find a Kenyan airport by code or name. Review runways and learn to spot an expired forecast.</p><a href="./guide.html#airports">Read a report →</a></div>
+<div><div class="tag">02 / Plan</div><h3>Build a route</h3><p>Move a waypoint and compare the new distance and track. Switch to the bundled map to keep practising offline.</p><a href="./guide.html#route">Draw your first leg →</a></div>
+<div><div class="tag">03 / Review</div><h3>Compare each leg</h3><p>Try a different wind, review your navigation log and export a PDF to discuss with your instructor.</p><a href="#wind-lesson">Try the wind lesson ↓</a></div>
+</div></section>
 <div class="night"><section id="wind-lesson">
 <div><div class="tag">Interactive lesson</div><h2>What does a headwind cost you?</h2>
 <p>Imagine a 60 NM leg at 100 kt true airspeed. Pick a wind and watch the groundspeed and flight time change.</p>
 <p>Start in calm air. Then try a 20 kt headwind. How many minutes does it add?</p>
 <details><summary>Check your answer</summary>It adds 9 minutes. In calm air the leg takes 36 minutes. With a 20 kt headwind your groundspeed drops to 80 kt and the leg takes 45 minutes.</details></div>
 <article aria-label="Interactive wind exercise">
+<noscript>The example shows a 20 kt headwind. Enable JavaScript to change the wind.</noscript>
 <div class="row"><strong>Wind exercise</strong><small>SIMULATION</small></div>
 <svg viewBox="0 0 400 244" role="img" aria-label="Illustrative straight 60 nautical mile route from A to B with a wind arrow">
 <defs>
@@ -74,7 +91,7 @@
 <text id="windlabel" x="200" y="55" text-anchor="middle" fill="#ffbb6a">20 kt headwind</text>
 </svg>
 <label for="choice">At 100 kt true airspeed, compare</label>
-<select id="choice"><option value="-20">20 kt headwind</option><option value="0">Calm air</option><option value="20">20 kt tailwind</option></select>
+<select id="choice" disabled><option value="-20">20 kt headwind</option><option value="0">Calm air</option><option value="20">20 kt tailwind</option></select>
 <output aria-live="polite">80 kt groundspeed · 45 min</output>
 <small>Illustrative exercise only. No live flight data.</small>
 </article>
@@ -86,12 +103,22 @@
 <details><summary>What does wind FROM mean?</summary>Enter the true direction the wind comes from. For a track of 090° true, wind from 090° is a headwind.</details>
 <details><summary>Where are my plans saved?</summary>Saved routes, waypoints and airport notes stay on your device or browser profile. Clearing app data can remove them. This website uses no analytics or account sign-in.</details>
 </section>
-<section id="downloads"><div class="tag">Release status</div><h2>NavAid is in development</h2>
+<section id="downloads"><div><div class="tag">Release status</div><h2>NavAid is in development</h2>
 <p>NavAid is an independent aviation education project for student pilots in Kenya. The first version is being tested on Android. There are no public downloads yet.</p>
-<p>Have a question? Visit <a href="./support.html">NavAid support</a> or email <a href="mailto:talianfinley@gmail.com">talianfinley@gmail.com</a>. Read our <a href="./privacy.html">privacy policy</a>.</p></section>
+<p>Have a question? Visit <a href="./support.html">NavAid support</a> or email <a href="mailto:talianfinley@gmail.com">talianfinley@gmail.com</a>. Read our <a href="./privacy.html">privacy policy</a>.</p></div>
+<div id="developer">
+<h2>Meet the developer</h2>
+<figure>
+<img src="./finley-talian.jpg" width="400" height="566" alt="Portrait of Finley Talian" loading="lazy">
+<figcaption>Finley Talian</figcaption>
+</figure>
+<!-- Add Finley’s approved short biography here in a paragraph. -->
+<a href="./support.html#feedback">Share feedback →</a>
+</div></section>
 <section id="sources"><h2>Data &amp; acknowledgements</h2>
-<p>The app uses study data. Data and imagery may be outdated. Sources include <a href="https://www.openaip.net/">OpenAIP</a>, <a href="https://ourairports.com/data/">OurAirports</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a>, <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> and <a href="https://www.esri.com/">Esri World Imagery</a>.</p>
+<p>The satellite preview uses <a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a>. NavAid displays airport data from OurAirports and selected Kenya airspace boundaries adapted from OpenAIP under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. The route is a training example only.</p>
+<p>App previews show study examples. Data and imagery may be outdated. Sources include <a href="https://www.openaip.net/">OpenAIP</a>, <a href="https://ourairports.com/data/">OurAirports</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a>, <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> and <a href="https://www.esri.com/">Esri World Imagery</a>.</p>
 <p>Station reports come from the <a href="https://aviationweather.gov/">NOAA Aviation Weather Center</a>. The planner uses <a href="https://open-meteo.com/">Open-Meteo</a> for model weather and elevation. The wind exercise uses illustrative values.</p>
 <a href="#content">Back to top ↑</a></section>
-</main><footer><div class="site-links"><a href="./index.html">Home</a><a href="./support.html">Support</a><a href="./testimonials.html">Testimonials</a><a href="./privacy.html">Privacy policy</a></div>NavAid · Kenya · Education and simulation only</footer>
+</main><footer><div class="site-links"><a href="./index.html" aria-current="page">Home</a> <a href="./guide.html">User guide</a> <a href="./support.html">Support</a> <a href="./testimonials.html">Testimonials</a> <a href="./privacy.html">Privacy policy</a></div>NavAid · Finley Talian · Kenya · Education and simulation only</footer>
 </body></html>

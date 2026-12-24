@@ -14,12 +14,16 @@ function showStep(index) {
   byId('step-count').textContent = 'App tour  /  0' + (index + 1) + ' of 0' + tour.length;
   byId('step-title').textContent = title;
   byId('instruction').textContent = text;
-  byId('caption').textContent = caption;
   const screen = byId('screen');
   if (screen) {
+    byId('caption').textContent = caption;
+    byId('map-credit').hidden = file !== 'satellite';
+    byId('study-credit').hidden = file === 'satellite';
     screen.alt = description;
     screen.src = './screens/' + file + '.png';
-    document.querySelector('.phone').href = screen.src;
+    const preview = document.querySelector('.phone');
+    preview.href = screen.src;
+    preview.setAttribute('aria-label', description + '. Open full size in a new tab');
   }
   byId('previous').disabled = index === 0;
   byId('next').textContent = index === tour.length - 1 ? 'Finish tour' : 'Next →';
@@ -41,7 +45,6 @@ function openTour(open) {
   byId('intro').hidden = open;
   byId('steps').hidden = !open;
   showStep(0);
-  if (!open && !byId('screen')) byId('caption').textContent = 'Android preview';
   const target = open ? byId('close-tour') : document.querySelector('#intro [data-start]');
   target.focus({preventScroll:true});
   byId('tour').scrollIntoView({block:'start'});
@@ -49,7 +52,10 @@ function openTour(open) {
 document.querySelectorAll('[data-start]').forEach(link => {
   link.onclick = event => { event.preventDefault(); openTour(true); };
 });
-byId('previous').onclick = () => showStep(current - 1);
+byId('previous').onclick = () => {
+  showStep(current - 1);
+  if (current === 0) byId('next').focus({preventScroll:true});
+};
 byId('next').onclick = () => current === tour.length - 1 ? openTour(false) : showStep(current + 1);
 byId('close-tour').onclick = () => openTour(false);
 if (location.hash === '#tour') openTour(true);
