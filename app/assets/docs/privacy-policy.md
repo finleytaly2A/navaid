@@ -12,7 +12,7 @@ NavAid also stores downloaded airport and runway records, requested terrain elev
 
 ## Maps and aviation data
 
-The GitHub Pages preview opens the bundled Kenya map and offers online street tiles only. Opening or moving an online map requests tiles for the visible area and zoom level. OpenStreetMap serves the street map and Esri serves satellite imagery. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
+The GitHub Pages preview uses OpenStreetMap street tiles by default. Turn on Offline Kenya map in Settings before opening the map to avoid online tile requests. Choosing satellite view in Google Maps sends Google the coordinates of the selected airfield or map point and the zoom level. The link excludes your saved route and notes. Opening or moving an online map requests tiles for the visible area and zoom level. OpenStreetMap serves the street map and Esri serves satellite imagery. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
 
 In builds with database updates enabled, NavAid checks the update host for a Kenya catalogue at startup or resume when a check is due. You can also check manually. Selecting Download requests a versioned Kenya package. The host receives the file request and your IP address. NavAid keeps the current and previous downloaded packages locally. Remove them in Settings under Aviation Database.
 
