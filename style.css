@@ -153,13 +153,17 @@ nav .brand{justify-content:flex-start}
   .lesson .phone{width:150px;box-shadow:none}
 }
 
-#downloads{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,32%);align-items:center;gap:2rem}
-#developer{text-align:center;border-left:1px solid #bdd4e9;padding-left:1.6rem}
-#developer h2{font-size:1.3rem;letter-spacing:-.03em;margin:0 0 1.25rem}
-#developer img{width:144px;height:160px;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:0 6px 18px #12396024}
-#developer figcaption{font:700 1.15rem/1.5 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none;margin:.75rem 0 .3rem}
-#developer a{display:inline-block;padding:.5rem;font-weight:600;font-size:.94rem}
-@media(max-width:800px){
-  #downloads{grid-template-columns:1fr}
-  #developer{border-left:none;border-top:1px solid #bdd4e9;padding:1.5rem 0 0}
+#developer h2{margin:0 0 2rem}
+.profile{display:grid;grid-template-columns:clamp(210px,24vw,300px) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.profile img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 8px 24px #12396021}
+.profile figcaption{font:700 1.25rem/1.4 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;margin:1rem 0 0;color:#102a43}
+.profile figcaption span{display:block;margin:.25rem 0 0;font-size:.9rem;font-weight:500;color:#36536b}
+.bio blockquote{border-left:4px solid #1976d2;padding-left:1em;margin:0 0 1.5rem;font:italic clamp(1.25rem,2vw,1.7rem)/1.45 Georgia,serif;color:#07549c;max-width:54ch}
+.bio p{color:#294d70}
+.bio a{display:inline-block;padding:.5rem 0;font-weight:650}
+@media(max-width:720px){
+  #developer h2{text-align:center}
+  .profile{grid-template-columns:1fr;gap:1.5rem}
+  .profile img{width:min(180px,60vw)}
+  .bio blockquote{padding-left:.8rem}
 }
