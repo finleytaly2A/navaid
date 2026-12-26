@@ -1,0 +1,45 @@
+# NavAid privacy policy
+
+Development draft · 26 December 2026
+
+Finley Talian develops NavAid and handles support and privacy requests. NavAid lets you study Kenyan airports and practise flight planning without an account. You can search the bundled airport directory, plan a route and view the bundled Kenya map on your device. The current app has no advertising or analytics SDK.
+
+## What stays on your device
+
+When you save a plan or bookmark, NavAid stores its name, waypoints and coordinates in the app or browser profile. A saved plan can also include aircraft, speed, wind and terrain settings. Airport notes store the text, airport, date and the pilot name you enter. You can leave the name blank. These records are local to that installation.
+
+NavAid also stores downloaded airport and runway records, requested terrain elevations and optional lake detail for reuse. The simulated aircraft position comes from your planned route. The current app does not request your device’s GPS position.
+
+## Maps and aviation data
+
+The GitHub Pages preview opens the bundled Kenya map and offers online street tiles only. Opening or moving an online map requests tiles for the visible area and zoom level. OpenStreetMap serves the street map and Esri serves satellite imagery. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
+
+In builds with database updates enabled, NavAid checks the update host for a Kenya catalogue at startup or resume when a check is due. You can also check manually. Selecting Download requests a versioned Kenya package. The host receives the file request and your IP address. NavAid keeps the current and previous downloaded packages locally. Remove them in Settings under Aviation Database.
+
+In a connected build, NavAid requests Kenyan aviation records through the configured gateway, which contacts OpenAIP. Runway refreshes download the OurAirports runway file from GitHub Pages and match it to airports on your device. Airport directory searches run locally.
+
+## Weather, terrain and notices
+
+The public web preview has no live METAR or TAF requests. In other builds, opening METAR & TAF requests the selected airport’s ICAO code from NOAA’s Aviation Weather Center. Opening a route briefing requests reports for supported departure and destination stations. Intermediate stations are requested when you open their reports. Native apps contact NOAA directly. The development web app sends the station code through its weather gateway. In that build, while a weather panel is open on the active web tab, NavAid automatically requests updated reports every five minutes. Reports stay in memory while the screen is open.
+
+Choosing surface weather sends the planned departure coordinates to Open-Meteo. Choosing terrain elevation sends the coordinates of points that need a lookup. A series of terrain samples can reveal the shape of your planned route. You can enter wind and terrain values manually.
+
+The NOTAM reader processes text you paste on your device and discards it when you close the reader. Opening a KCAA link takes you to an external website.
+
+## What an online service receives
+
+The service your device connects to receives your IP address and the requested resource. Depending on your platform it may also receive browser or app information. Providers may process requests outside Kenya. Each provider controls its own logs and retention. GitHub Pages hosts the public preview and receives your IP address and requests for app files. The browser may also request fonts from Google (fonts.gstatic.com), which receives your IP address and browser request information. The local test gateway is separate from the public preview. Before a public gateway launches, we will identify its operator, hosting locations and log retention period here.
+
+## Sharing and removing data
+
+Sharing airport information or exporting a PDF or GPX lets you choose a destination. An exported file may contain route names and coordinates. The destination app or recipient controls its copy. Opening an external link also brings that site's privacy practices into effect.
+
+You can delete individual saved routes and bookmarks in the planner. Under My Airport Notes, use Edit note or Delete note for one entry, or Clear all notes for that airport. Deletion requires confirmation and cannot be undone. It leaves other airports, saved plans and bookmarks unchanged. To remove all local notes and caches together, clear NavAid’s app storage or the browser’s site data. This also removes saved plans and bookmarks. Manage exported files and shared copies separately.
+
+In Settings, Send Feedback opens an email draft addressed to NavAid with the topic you select. You choose what to include and whether to send it. We ask for your permission before publishing any feedback as a testimonial.
+
+## Privacy questions and rights
+
+In Kenya you can ask how your personal data is used, request access, object to processing, or request correction or deletion of false or misleading personal data. Kenya’s Office of the Data Protection Commissioner explains these rights at www.odpc.go.ke. You can also lodge a complaint with that office.
+
+For privacy questions or requests, email talianfinley@gmail.com. Include only the information needed to explain your request. If you email us, your email address and the contents of your message are available to the recipient and email provider. Finley Talian keeps support and privacy emails for six months after the request is resolved, then deletes them from the support mailbox. Check the dated policy in Settings when you update NavAid.
