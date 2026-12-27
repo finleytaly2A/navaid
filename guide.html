@@ -25,15 +25,29 @@
 </nav></header>
 <main id="content">
 <div class="sky"><div class="reading">
-<div class="tag"><span></span> Android user guide</div>
-<p><a href="./app/">Open the web preview</a> for browser practice. These instructions show Android. On wide browser windows, use the left sidebar to switch between Airports, Map and Settings. Smaller windows show these tabs at the bottom. The web map opens with OpenStreetMap. Choose Layers → Offline Kenya map to switch to the bundled map. Press and hold a point on the map or route planner, then choose <strong>Satellite view in Google Maps</strong>. You can also choose it on an airfield’s details page. Google Maps opens separately and needs internet access. The preview links to historical KCAA frequency pages. Live METAR and TAF are unavailable.</p>
+<div class="tag"><span></span> NavAid user guide</div>
 <h1>Your first <em>practice route</em></h1>
 <p>Choose two points in Kenya, compare flight times and save your work. The screenshots show a training example from the Android test build. Select an image to enlarge it.</p>
 <p class="notice">For study and simulation only. For real flights, use current official AIP publications, NOTAMs, charts and weather briefings.</p>
-<div class="jump"><a href="#airports">Airports</a><a href="#notes">Notes</a><a href="#route">Route</a><a href="#offline">Offline map</a><a href="#wind">Wind</a><a href="#log">Navlog</a></div>
+<div class="jump"><a href="#satellite">Satellite view</a><a href="#airports">Airports</a><a href="#notes">Notes</a><a href="#route">Route</a><a href="#offline">Offline map</a><a href="#wind">Wind</a><a href="#log">Navlog</a></div>
 </div></div>
+<section class="map-guide" id="satellite">
+<div class="tag"><span></span> Map controls</div>
+<h2>See an airfield from above</h2>
+<p>The web preview and the Windows and Linux apps open with OpenStreetMap. To inspect an airfield, open its details and choose <strong>Satellite view in Google Maps</strong>. You can also pick any point in <strong>Map</strong> or <strong>Plan a Route</strong>.</p>
+<div class="platform-tips">
+<div><h3>Web browser</h3><p>Press and hold a point with your finger or the left mouse button. Choose <strong>Satellite view in Google Maps</strong>.</p></div>
+<div><h3>Windows and Linux</h3><p>Right-click a point or press and hold it. Choose <strong>Satellite view in Google Maps</strong> to open your browser.</p></div>
+<div><h3>Android app</h3><p>Satellite imagery opens inside NavAid. In <strong>Map → Layers</strong>, turn off <strong>Satellite imagery</strong> for street view.</p></div>
+</div>
+<p>Google Maps needs internet access. It opens separately at the selected coordinates and zoom level. Your route, notes and airspace overlays stay in NavAid. Switch back to resume planning.</p>
+<p><a href="./app/">Open the web app</a>. Wide screens have a left sidebar and smaller screens have bottom tabs. The preview links to historical KCAA frequency pages. In <strong>Weather → Forecast</strong>, select an airport and choose <strong>Load forecast</strong>. Live METAR, TAF and SIGMET reports are disabled in the preview.</p>
+</section>
 <section class="lesson" id="airports">
 <div><div class="tag">Lesson 01 / 05</div><h2>Read an airport report</h2><p>Open <strong>Airports</strong> and search by name or code. Try HKNW for Wilson. Select the airport to see its location, runways and any published frequencies in the study data.</p>
+<p>Where available, the KCAA link opens the historical 15 May 2025 edition in your browser. Frequencies shown in NavAid come from separate study records. Check current official sources before flight.</p>
+<p>In the latest private Android and desktop builds, open <strong>Weather</strong> and choose <strong>Load Kenya weather</strong>. Stations lists Aviation Weather Center reports. Check the station name and distance before using a nearby report for study. Map shows reported categories and available SIGMET areas. Missing data does not mean clear skies. Optional five-minute updates run while Stations or Map is visible.</p>
+<p>Route opens your briefing. Forecast sends the selected airport’s coordinates to Open-Meteo for six hourly model estimates. The web preview keeps live aviation reports disabled.</p>
 <p>Expand <strong>METAR &amp; TAF</strong> online. A METAR describes an observation. A TAF covers a forecast period. Check the UTC timestamps before opening either decoder. The Wilson example shows an expired forecast.</p>
 <p>Missing fields are unknown. Historical VHF entries are dated study references. Check <strong>Settings → Aviation Database</strong> for the installed edition.</p>
 <h3 id="notes">Manage airport notes</h3>
@@ -46,12 +60,13 @@
 <div><div class="tag">Lesson 02 / 05</div><h2>Draw a practice leg</h2><p>Open <strong>Map → Plan a Route</strong>. Enable the pencil and tap two places on the map. Your first point is the departure and your second is the destination.</p>
 <p>Drag a custom point and compare the distance in nautical miles (NM) and the track. Try <strong>Reverse</strong> in the planner to swap the order. Reversing clears the departure model wind.</p>
 <p>Custom points have no station reports. Choose airports when you want to practise interpreting a departure or arrival briefing.</p><a href="#content">Back to guide ↑</a></div>
-<figure><a class="phone" href="./screens/satellite.png" target="_blank" rel="noopener"><img loading="lazy" src="./screens/satellite.png" alt="Simulated leg between WP1 and WP2 over satellite imagery (opens full size in a new tab)" width="1080" height="2400"></a><figcaption>Simulated route · <a href="./index.html#sources">Map credits</a><br>© 2026 Esri and its licensors. All rights reserved.<br>Esri, Vantor, Earthstar Geographics and the GIS User Community</figcaption></figure>
+<figure><a class="phone" href="./screens/satellite.png" target="_blank" rel="noopener"><img loading="lazy" src="./screens/satellite.png" alt="Simulated leg between WP1 and WP2 over satellite imagery (opens full size in a new tab)" width="1080" height="2400"></a><figcaption>Android satellite view · Simulated route · <a href="./index.html#sources">Map credits</a><br>© 2026 Esri and its licensors. All rights reserved.<br>Esri, Vantor, Earthstar Geographics and the GIS User Community</figcaption></figure>
 </section>
 <section class="lesson" id="offline">
 <div><div class="tag">Lesson 03 / 05</div><h2>Switch to the bundled map</h2><p>In <strong>Map → Layers</strong>, choose <strong>Offline Kenya map</strong>. Find your two points again. Compare the airspace boundaries and use the layer key to identify their colours.</p>
-<p>Online satellite and street detail covers Kenya and a buffer of roughly 25 km beyond the border. Farther out, the simpler regional map continues. The edge of the imagery only marks map coverage.</p>
-<p>The bundled map, directory and saved plans work offline. Satellite tiles and fresh reports need internet access. Airspace overlays can be incomplete and do not confirm whether an area is active.</p><a href="#content">Back to guide ↑</a></div>
+<p>Inside NavAid, street tiles and Android satellite imagery cover Kenya and about 25 km beyond the border. The regional map continues farther out. This limit does not apply to the separate Google Maps view.</p>
+<p>When online tiles fail, NavAid switches to the bundled map and checks for recovery. Choose Retry to check immediately. Turning on Offline Kenya map keeps it offline until you switch back or restart. The bundled map, directory and saved plans work offline. Satellite tiles and fresh reports need internet access. Airspace overlays can be incomplete and do not confirm whether an area is active.</p>
+<p>Installed apps reuse recently viewed street tiles. To remove them, choose <strong>Settings → Map → Clear street map cache</strong>. Your bundled map, saved plans and airport notes stay in place. The web app uses your browser’s cache.</p><a href="#content">Back to guide ↑</a></div>
 <figure><a class="phone" href="./screens/offline.png" target="_blank" rel="noopener"><img loading="lazy" src="./screens/offline.png" alt="Practice route over the simplified Kenya map (opens full size in a new tab)" width="1080" height="2400"></a><figcaption><a href="./index.html#sources">Study example · Sources</a></figcaption></figure>
 </section>
 <section class="lesson" id="wind">

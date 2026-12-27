@@ -30,11 +30,11 @@
 <section class="hero" id="tour" aria-label="NavAid app tour">
 <div class="copy">
 <div id="intro">
-<div class="tag"><span></span> For student pilots · Kenya</div>
+<div class="tag"><span></span> Kenya · Flight training</div>
 <h1>Plan a flight<br><em>over Kenya.</em></h1>
-<p>Plot a practice route on the Kenya map. Explore Kenyan airspace and see how wind changes your flight time.</p>
-<div class="actions"><a class="button" href="./app/">Launch web preview <span aria-hidden="true">→</span></a><a href="./guide.html" data-start>Take the app tour</a></div>
-<div class="note">Education and simulation only · Press and hold the web map to open satellite view in Google Maps. Live METAR and TAF are unavailable.</div>
+<p>Explore airfields, trace a practice route and see how the wind changes your flight time.</p>
+<div class="actions"><a class="button" href="./app/">Open web app <span aria-hidden="true">→</span></a><a href="./guide.html" data-start>Take the app tour</a></div>
+<div class="note">For education and simulation only. Try route planning, OpenStreetMap and six-hour surface forecasts in the web preview. Live METAR, TAF and SIGMET reports are available in the installed test apps. <a href="./guide.html#satellite">How to see satellite imagery →</a></div>
 </div>
 <div id="steps" hidden>
 <button class="back" id="close-tour">← Overview</button>
@@ -66,6 +66,21 @@
 <div><div class="tag">02 / Plan</div><h3>Build a route</h3><p>Move a waypoint and compare the new distance and track. Switch to the bundled map to keep practising offline.</p><a href="./guide.html#route">Draw your first leg →</a></div>
 <div><div class="tag">03 / Review</div><h3>Compare each leg</h3><p>Try a different wind, review your navigation log and export a PDF to discuss with your instructor.</p><a href="#wind-lesson">Try the wind lesson ↓</a></div>
 </div></section>
+<div class="sky"><section id="tablet" aria-labelledby="tablet-title">
+<div>
+<div class="tag"><span></span> Android tablet preview</div>
+<h2 id="tablet-title">A closer look at Mombasa</h2>
+<p>Find Moi International Airport on the satellite map. Can you trace its runways and spot where the city meets the coast?</p>
+<p><a href="./guide.html#satellite">Explore satellite view on your device →</a></p>
+</div>
+<figure>
+<a class="tablet-frame" href="./screens/tablet.png" target="_blank" rel="noopener" aria-label="Open the full-size tablet map in a new tab">
+<img src="./screens/tablet.png" width="2560" height="1600" loading="lazy" alt="NavAid satellite map centred on Moi International Airport (HKMO) near Mombasa">
+</a>
+<figcaption>Pixel Tablet emulator · <a href="./screens/tablet.png">View full size</a> · <a href="#sources">Map credits</a>
+<small>© 2026 Esri and its licensors. All rights reserved.<br>Esri, Vantor, Earthstar Geographics and the GIS User Community</small></figcaption>
+</figure>
+</section></div>
 <div class="night"><section id="wind-lesson">
 <div><div class="tag">Interactive lesson</div><h2>What does a headwind cost you?</h2>
 <p>Imagine a 60 NM leg at 100 kt true airspeed. Pick a wind and watch the groundspeed and flight time change.</p>
@@ -98,13 +113,14 @@
 </section></div>
 <section id="faq"><h2>Common questions</h2>
 <details open><summary>Can I use NavAid for a real flight?</summary>No. NavAid is for education and simulation only. It is not an approved EFB or navigation system. Consult current official AIP publications, NOTAMs, weather briefings and aeronautical charts.</details>
+<details><summary>Why does my map look different from the phone preview?</summary>The phone shows Android’s built-in satellite imagery. Web, Windows and Linux start with street maps. <a href="./guide.html#satellite">See the satellite controls for your device</a>.</details>
 <details><summary>Can I study offline?</summary>Use the bundled Kenya map, study snapshots and saved routes. Satellite imagery, online map tiles and new weather reports need internet access.</details>
 <details><summary>Does NavAid show live NOTAMs?</summary>NavAid links to KCAA and helps you read a pasted notice. It does not retrieve or verify live NOTAMs.</details>
 <details><summary>What does wind FROM mean?</summary>Enter the true direction the wind comes from. For a track of 090° true, wind from 090° is a headwind.</details>
 <details><summary>Where are my plans saved?</summary>Saved routes, waypoints and airport notes stay on your device or browser profile. Clearing app data can remove them. This website uses no analytics or account sign-in.</details>
 </section>
-<section id="downloads"><div><div class="tag">Release status</div><h2>NavAid is in development</h2>
-<p>NavAid is an independent aviation education project for student pilots in Kenya. The first version is being tested on Android. There are no public downloads yet. You can <a href="./app/">try the web preview</a> in your browser.</p>
+<section id="downloads"><div><div class="tag">Release status</div><h2>Try NavAid in your browser</h2>
+<p>Try the <a href="./app/">web app</a> in preview or check <a href="./downloads.html#desktop">Windows and Linux requirements</a>. Android is in private testing.</p>
 <div class="actions"><a class="button" href="./downloads.html">Check availability →</a><a href="./downloads.html#history">Release notes</a></div>
 <p>Have a question? Visit <a href="./support.html">NavAid support</a> or email <a href="mailto:talianfinley@gmail.com">talianfinley@gmail.com</a>. Read our <a href="./privacy.html">privacy policy</a>.</p></div>
 </section>

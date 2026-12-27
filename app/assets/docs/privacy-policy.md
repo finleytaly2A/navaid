@@ -1,6 +1,6 @@
 # NavAid privacy policy
 
-Development draft · 26 December 2026
+Effective 27 December 2026
 
 Finley Talian develops NavAid and handles support and privacy requests. NavAid lets you study Kenyan airports and practise flight planning without an account. You can search the bundled airport directory, plan a route and view the bundled Kenya map on your device. The current app has no advertising or analytics SDK.
 
@@ -14,15 +14,19 @@ NavAid also stores downloaded airport and runway records, requested terrain elev
 
 The web, Windows, Linux and iOS maps use OpenStreetMap street tiles by default. Android opens with Esri satellite imagery. Turn on Offline Kenya map in Settings before opening the map to avoid online tile requests. Choosing satellite view in Google Maps sends Google the coordinates of the selected airfield or map point and the zoom level. The link excludes your saved route and notes. Opening or moving an online map requests tiles for the visible area and zoom level. OpenStreetMap serves the street map and Esri serves satellite imagery. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
 
+On installed apps, NavAid keeps up to 2,048 recently viewed OpenStreetMap tiles in local storage to reduce repeat requests. The tile addresses and images can reveal areas you viewed. Expired tiles may remain for revalidation until replaced or cleared. In Settings under Map, select Clear street map cache to remove these stored tiles. This leaves your routes, notes and bundled map intact. Browsers manage their own cache. This feature does not store satellite imagery.
+
+On Windows and Linux, NavAid checks a version file on GitHub Pages at startup or resume when a daily check is due. A failed check can retry after an hour. Turn off automatic checks or check manually in Settings under App updates. GitHub receives the request and your IP address. NavAid compares versions on your device and stores the result, check time and preference locally. The request excludes your installed version, routes, notes and location. Reviewing an update opens the NavAid website in your browser.
+
 In builds with database updates enabled, NavAid checks the update host for a Kenya catalogue at startup or resume when a check is due. You can also check manually. Selecting Download requests a versioned Kenya package. The host receives the file request and your IP address. NavAid keeps the current and previous downloaded packages locally. Remove them in Settings under Aviation Database.
 
 In a connected build, NavAid requests Kenyan aviation records through the configured gateway, which contacts OpenAIP. Runway refreshes download the OurAirports runway file from GitHub Pages and match it to airports on your device. Airport directory searches run locally.
 
 ## Weather, terrain and notices
 
-The public web preview has no live METAR or TAF requests. In other builds, opening METAR & TAF requests the selected airport’s ICAO code from NOAA’s Aviation Weather Center. Opening a route briefing requests reports for supported departure and destination stations. Intermediate stations are requested when you open their reports. Native apps contact NOAA directly. The development web app sends the station code through its weather gateway. In that build, while a weather panel is open on the active web tab, NavAid automatically requests updated reports every five minutes. Reports stay in memory while the screen is open.
+The public web preview has no live METAR or TAF requests. In other builds, opening METAR & TAF requests the selected airport’s ICAO code from NOAA’s Aviation Weather Center. Opening a route briefing requests reports for supported departure and destination stations. Intermediate stations are requested when you open their reports. Native apps contact NOAA directly. The development web app sends the station code through its weather gateway. In that build, while a weather panel is open on the active web tab, NavAid automatically requests updated reports every five minutes. Station reports stay in memory. In installed apps, Load Kenya weather sends the Kenyan station codes from the directory to NOAA for six hours of observations and current forecasts. NavAid also requests SIGMETs and filters them on the device for the Nairobi flight information region. These requests exclude your route and GPS position. If enabled, automatic regional checks run every five minutes while Stations or Map is visible. Previous reports may remain in memory until you close the app. The public browser preview makes no regional requests.
 
-Choosing surface weather sends the planned departure coordinates to Open-Meteo. Choosing terrain elevation sends the coordinates of points that need a lookup. A series of terrain samples can reveal the shape of your planned route. You can enter wind and terrain values manually.
+In Weather, Load forecast sends the selected airport coordinates to Open-Meteo for six hourly surface estimates. In the route planner, choosing surface weather sends the planned departure coordinates to Open-Meteo. Choosing terrain elevation sends the coordinates of points that need a lookup. A series of terrain samples can reveal the shape of your planned route. You can enter wind and terrain values manually.
 
 The NOTAM reader processes text you paste on your device and discards it when you close the reader. Opening a KCAA link takes you to an external website.
 

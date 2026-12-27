@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Check NavAid Android availability, device requirements, development notes and plans for other platforms.">
+<meta name="description" content="Try the NavAid web preview and check testing status for Android, Windows, Linux and iOS.">
 <title>Downloads and release notes | NavAid</title>
 <link rel="icon" href="./logo.png">
 <link rel="stylesheet" href="./style.css">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NavAid">
 <meta property="og:title" content="Downloads and release notes | NavAid">
-<meta property="og:description" content="Check NavAid Android availability, device requirements, development notes and plans for other platforms.">
+<meta property="og:description" content="Try the NavAid web preview and check testing status for Android, Windows, Linux and iOS.">
 <meta property="og:url" content="https://finleytaly2a.github.io/navaid/downloads.html">
 <meta property="og:image" content="https://finleytaly2a.github.io/navaid/logo.png">
 <meta property="og:image:alt" content="NavAid aircraft logo">
@@ -24,26 +24,72 @@
 <a href="./index.html#features">Features</a><a href="./guide.html">User guide</a><a href="./support.html">Support</a><a class="outline" aria-current="page" href="./downloads.html">Downloads</a>
 </nav></header>
 <main id="content">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<symbol id="windows-icon" viewBox="0 0 40 40">
+<path fill="#0877d5" d="M3 3h16v16H3zM21 3h16v16H21zM3 21h16v16H3zM21 21h16v16H21z"/>
+</symbol>
+<symbol id="linux-icon" viewBox="0 0 40 40">
+<path fill="#102a43" d="M20 1c-7 0-9 5-9 12 0 5-8 9-8 18l5-3c0 6 5 9 12 9s12-3 12-9l5 3c0-9-8-13-8-18 0-7-2-12-9-12Z"/>
+<g fill="white"><ellipse cx="20" cy="25" rx="10" ry="10.5"/><ellipse cx="16.7" cy="11.5" rx="3" ry="4.5"/><ellipse cx="23.3" cy="11.5" rx="3" ry="4.5"/></g>
+<g fill="#102a43"><circle cx="17.5" cy="12" r="1.4"/><circle cx="22.5" cy="12" r="1.4"/></g>
+<path fill="#f7ab24" d="M14 15q6-5 12 0l-6 4ZM7 31q4-5 11 5-4 4-15 1ZM33 31q-4-5-11 5 4 4 15 1Z"/>
+</symbol>
+</svg>
 <div class="sky"><section class="release-hero">
 <div>
-<div class="tag"><span></span> NavAid for Android</div>
-<h1>Downloads</h1>
-<p>NavAid is in testing. There’s no public download yet. We’ll add the official Google Play link here when the app is available.</p>
-<div class="actions"><a class="button" href="#history">Release notes ↓</a><a href="./index.html#tour">Explore the app tour →</a></div>
+<div class="tag"><span></span> Platform availability</div>
+<h1>Choose your<br><em>platform.</em></h1>
+<p>Start a practice flight in your browser without installing anything, or check the requirements for your computer.</p>
+<div class="actions"><a class="button" href="./app/">Open web app →</a><a href="#desktop">Desktop apps ↓</a><a href="#history">Release notes ↓</a></div>
+<div class="note">Education and simulation only · No account required</div>
 </div>
 <div class="build-card">
-<div class="build-heading"><img src="./logo.png" alt="" width="56" height="56"><div><strong>NavAid</strong><div class="tag">Test build</div></div></div>
-<dl>
-<div><dt>Version</dt><dd>1.0.0 · Build 1</dd></div>
-<div><dt>Minimum OS</dt><dd>Android 7.0</dd></div>
-<div><dt>Release date</dt><dd>Unannounced</dd></div>
+<div class="build-heading"><img src="./logo.png" alt="" width="48" height="48"><div><strong>NavAid</strong><div class="tag">Availability</div></div></div>
+<dl class="platform-list">
+<div><dt>Web app</dt><dd class="live">Public preview</dd></div>
+<div><dt>Android</dt><dd>Private testing</dd></div>
+<div><dt><a href="#windows"><svg class="os-icon" aria-hidden="true"><use href="#windows-icon"/></svg>Windows x64</a></dt><dd id="windows-status">Private testing</dd></div>
+<div><dt><a href="#linux"><svg class="os-icon" aria-hidden="true"><use href="#linux-icon"/></svg>Linux · Flatpak</a></dt><dd id="linux-status">Private testing</dd></div>
+<div><dt>iOS</dt><dd>Unreleased</dd></div>
 </dl>
-<p>These requirements apply to the current test build. Final compatibility may change.</p>
+<p>Looking for a specific build? Check the <a href="#history">release notes</a>.</p>
 </div>
 </section></div>
 <article class="reading releases">
-<h2 id="history">Version history</h2>
-<p>NavAid has no public releases yet. These notes cover the Android version currently being tested.</p>
+<h2 id="desktop">Windows and Linux</h2>
+<p>NavAid desktop is proprietary software, free for personal, non-commercial aviation education and simulation. <a href="./app/assets/docs/desktop-terms.md">Read the desktop licence</a>.</p>
+<div class="desktop-options">
+<section id="windows">
+<div class="tag"><svg class="os-icon" aria-hidden="true"><use href="#windows-icon"/></svg>Windows · x64</div>
+<h3>Windows setup</h3>
+<p>Requires 64-bit Windows on an Intel or AMD processor. Setup installs NavAid for your user account and adds a Start menu shortcut.</p>
+<div id="windows-package">Private testing · No public installer yet</div>
+</section>
+<section id="linux">
+<div class="tag"><svg class="os-icon" aria-hidden="true"><use href="#linux-icon"/></svg>Linux · x86-64</div>
+<h3>Flatpak</h3>
+<p>Requires Flatpak and the GNOME Platform 50 runtime. Allow extra space and an internet connection if you need to install the runtime.</p>
+<div id="linux-package">Private testing · No public package yet</div>
+</section>
+</div>
+<details><summary>How do I verify a download?</summary>
+<p>Compare the SHA-256 shown here with the value calculated on your computer. In the download folder, replace FILENAME with the exact file name.</p>
+<p>Windows PowerShell<br><code>Get-FileHash -Algorithm SHA256 "FILENAME"</code></p>
+<p>Linux terminal<br><code>sha256sum "FILENAME"</code></p>
+<p>If the values differ, do not install the file. <a href="./support.html">Contact support</a>. A matching checksum confirms file integrity. Also check the publisher before installing.</p>
+</details>
+<details><summary>How do desktop updates work?</summary>
+<p>Open <strong>Settings → App updates</strong> and select <strong>Check now</strong>. When a new version is available, review it here. Close NavAid before installing. Checks are separate from aviation data updates. No installer runs automatically.</p>
+</details>
+<p>Use <a href="./guide.html#satellite">satellite view in Google Maps</a> to inspect a point while keeping your practice route in NavAid.</p>
+<h2 id="history">Release notes</h2>
+<div class="changes" id="desktop-notes">
+<div class="tag">Desktop · Private testing</div>
+<h3>Windows and Linux · 1.0.0 build 1</h3>
+<p>Navigate from the sidebar, switch to the bundled Kenya map when offline and check for app updates in Settings. Right-click a point to open satellite imagery in Google Maps while online.</p>
+</div>
+<h3>Android</h3>
+<p>These notes cover the Android test build, version 1.0.0 · Build 1. It requires Android 7.0 or later. Final requirements may change.</p>
 <div class="changes" id="v1-0-0">
 <div class="tag">In development</div>
 <h3>Version 1.0.0</h3>
@@ -57,11 +103,10 @@
 </div>
 <h2>What works offline?</h2>
 <p>The bundled Kenya map, airport directory and saved plans work offline. New weather reports and online map tiles require internet access. <a href="./guide.html#offline">Learn about map coverage</a>.</p>
-<h2 id="web">Web preview</h2>
-<p>Practise routes in your browser using OpenStreetMap by default or the bundled Kenya map offline. Satellite view opens separately in Google Maps. Live METAR and TAF are unavailable. Historical frequency references open on KCAA’s website. Saved plans and notes stay in this browser.</p>
-<div class="actions"><a class="button" href="./app/">Launch web preview →</a></div>
-<h2>Other platforms</h2>
-<p>Windows and Linux development is underway. There are no public iOS or desktop downloads or announced launch dates.</p>
+<h2 id="web">Web app preview</h2>
+<p>Practise routes in your browser using OpenStreetMap by default or the bundled Kenya map after the preview loads. Satellite view opens separately in Google Maps. Historical frequency references open on KCAA’s website. Saved plans and notes stay in this browser.</p>
+<p>Choose <strong>Weather → Forecast</strong>, select an airport and tap <strong>Load forecast</strong> for six hours of Open-Meteo surface estimates. The web preview also includes the Route view. Live METAR, TAF and SIGMET reports and the regional weather map are available in the Windows, Linux and Android apps, currently in private testing.</p>
+<div class="actions"><a class="button" href="./app/">Open web app →</a></div>
 <p class="notice">NavAid is for education and simulation only. For real flights, consult current official AIP publications, NOTAMs, charts and weather briefings.</p>
 <div class="jump"><a href="./guide.html">Read the guide</a><a href="./support.html">Get support</a><a href="#content">Back to top ↑</a></div>
 </article></main>
