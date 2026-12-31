@@ -6,13 +6,13 @@ Finley Talian develops NavAid and handles support and privacy requests. NavAid l
 
 ## What stays on your device
 
-When you save a plan or bookmark, NavAid stores its name, waypoints and coordinates in the app or browser profile. A saved plan can also include aircraft, speed, wind and terrain settings. Airport notes store the text, airport, date and the pilot name you enter. You can leave the name blank. These records are local to that installation.
+When you save a plan or bookmark, NavAid stores its name, waypoints and coordinates in the app or browser profile. A saved plan can also include aircraft, speed, wind and terrain settings. Airport notes store the text, airport, date and the pilot name you enter. You can leave the name blank. NavAid stores these records locally. Depending on your device and settings, Android may include app data in system backups or transfer it to another device.
 
 NavAid also stores downloaded airport and runway records, requested terrain elevations and optional lake detail for reuse. The simulated aircraft position comes from your planned route. The current app does not request your device’s GPS position.
 
 ## Maps and aviation data
 
-The web, Windows, Linux and iOS maps use OpenStreetMap street tiles by default. Android opens with Esri satellite imagery. Turn on Offline Kenya map in Settings before opening the map to avoid online tile requests. Choosing satellite view in Google Maps sends Google the coordinates of the selected airfield or map point and the zoom level. The link excludes your saved route and notes. Opening or moving an online map requests tiles for the visible area and zoom level. OpenStreetMap serves the street map and Esri serves satellite imagery. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
+NavAid opens with OpenStreetMap street tiles on Android, web, Windows, Linux and iOS. Turn on Offline Kenya map in Settings before opening the map to avoid online tile requests. Choosing satellite view in Google Maps sends Google the coordinates of the selected airfield or map point and the zoom level. The link excludes your saved route and notes. Opening or moving an online map requests tiles for the visible area and zoom level. Earlier Android test builds with in-app satellite imagery contact Esri for those tiles. These requests can reveal the area you are studying. Choose Layers → Offline Kenya map to use the bundled map. Downloading extra lake detail contacts GitHub for the Natural Earth data file.
 
 On installed apps, NavAid keeps up to 2,048 recently viewed OpenStreetMap tiles in local storage to reduce repeat requests. The tile addresses and images can reveal areas you viewed. Expired tiles may remain for revalidation until replaced or cleared. In Settings under Map, select Clear street map cache to remove these stored tiles. This leaves your routes, notes and bundled map intact. Browsers manage their own cache. This feature does not store satellite imagery.
 
