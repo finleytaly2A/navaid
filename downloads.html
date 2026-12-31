@@ -49,7 +49,7 @@
 <div><dt>Web app</dt><dd class="live">Public preview</dd></div>
 <div><dt>Android</dt><dd>Private testing</dd></div>
 <div><dt><a href="#windows"><svg class="os-icon" aria-hidden="true"><use href="#windows-icon"/></svg>Windows x64</a></dt><dd id="windows-status">Private testing</dd></div>
-<div><dt><a href="#linux"><svg class="os-icon" aria-hidden="true"><use href="#linux-icon"/></svg>Linux · Flatpak</a></dt><dd id="linux-status">Private testing</dd></div>
+<div><dt><a href="#linux"><svg class="os-icon" aria-hidden="true"><use href="#linux-icon"/></svg>Ubuntu · .deb</a></dt><dd id="linux-status">Available</dd></div>
 <div><dt>iOS</dt><dd>Unreleased</dd></div>
 </dl>
 <p>Looking for a specific build? Check the <a href="#history">release notes</a>.</p>
@@ -67,9 +67,9 @@
 </section>
 <section id="linux">
 <div class="tag"><svg class="os-icon" aria-hidden="true"><use href="#linux-icon"/></svg>Linux · x86-64</div>
-<h3>Flatpak</h3>
-<p>Requires Flatpak and the GNOME Platform 50 runtime. Allow extra space and an internet connection if you need to install the runtime.</p>
-<div id="linux-package">Private testing · No public package yet</div>
+<h3>Ubuntu installer (.deb)</h3>
+<p>Tested on Ubuntu 24.04 LTS for Intel and AMD 64-bit PCs. Open the downloaded .deb in App Center, or run <code>sudo apt install ./NavAid-v1.0.0-build.1-linux-amd64.deb</code> in your download folder. Then open NavAid from Applications.</p>
+<div id="linux-package"><strong>Version 1.0.0+1</strong> · 13.6 MiB<a class="button" href="https://github.com/finleytaly2A/navaid/releases/download/v1.0.0-build.1/NavAid-v1.0.0-build.1-linux-amd64.deb">Download for Linux</a><a href="#linux-notes">Release notes</a><details><summary>SHA-256</summary><code>75ee55e736c2f548813fb4089a70e1619d0c852424cc135f103153ae9675fa16</code>14,298,338 bytes</details></div>
 </section>
 </div>
 <details><summary>How do I verify a download?</summary>
@@ -83,8 +83,8 @@
 </details>
 <p>Use <a href="./guide.html#satellite">satellite view in Google Maps</a> to inspect a point while keeping your practice route in NavAid.</p>
 <h2 id="history">Release notes</h2>
-<div class="changes" id="desktop-notes">
-<div class="tag">Desktop · Private testing</div>
+<div class="changes" id="linux-notes"><h3>Linux · 1.0.0+1</h3><p>First Ubuntu amd64 installer. Explore Kenyan airports, simulate practice routes and use the bundled map offline. Verified installation and keyboard navigation on Ubuntu 24.04.4 LTS. For personal, non-commercial education and simulation only.</p><a href="#linux">Back to Linux</a></div><div class="changes" id="desktop-notes">
+<div class="tag">Earlier desktop test build</div>
 <h3>Windows and Linux · 1.0.0 build 1</h3>
 <p>Navigate from the sidebar, switch to the bundled Kenya map when offline and check for app updates in Settings. Right-click a point to open satellite imagery in Google Maps while online.</p>
 </div>
@@ -105,7 +105,7 @@
 <p>The bundled Kenya map, airport directory and saved plans work offline. New weather reports and online map tiles require internet access. <a href="./guide.html#offline">Learn about map coverage</a>.</p>
 <h2 id="web">Web app preview</h2>
 <p>Practise routes in your browser using OpenStreetMap by default or the bundled Kenya map after the preview loads. Satellite view opens separately in Google Maps. Historical frequency references open on KCAA’s website. Saved plans and notes stay in this browser.</p>
-<p>Choose <strong>Weather → Forecast</strong>, select an airport and tap <strong>Load forecast</strong> for six hours of Open-Meteo surface estimates. The web preview also includes the Route view. Live METAR, TAF and SIGMET reports and the regional weather map are available in the Windows, Linux and Android apps, currently in private testing.</p>
+<p>Choose <strong>Weather → Forecast</strong>, select an airport and tap <strong>Load forecast</strong> for six hours of Open-Meteo surface estimates. The web preview also includes the Route view. Live METAR, TAF and SIGMET reports and the regional weather map are available in the Windows, Linux and Android apps.</p>
 <div class="actions"><a class="button" href="./app/">Open web app →</a></div>
 <p class="notice">NavAid is for education and simulation only. For real flights, consult current official AIP publications, NOTAMs, charts and weather briefings.</p>
 <div class="jump"><a href="./guide.html">Read the guide</a><a href="./support.html">Get support</a><a href="#content">Back to top ↑</a></div>
