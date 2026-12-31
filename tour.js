@@ -1,5 +1,5 @@
 const tour = [
-  ['satellite', 'Satellite view', 'Plot a route over Kenya.', 'Open Map and choose Plan a Route. Tap the pencil, then choose two points. Android shows satellite imagery here. On web, press and hold a point. On Windows or Linux, right-click it. Choose Satellite view in Google Maps while online.', 'A two-point route over satellite imagery of Kenya with airspace boundaries'],
+  ['satellite', 'Satellite view', 'Plot a route over Kenya.', 'Open Map and choose Plan a Route. Tap the pencil, then choose two points. This screenshot shows an earlier Android build. On Android or web, press and hold a point. On Windows or Linux, right-click it. Choose Satellite view in Google Maps while online.', 'A two-point route over satellite imagery of Kenya with airspace boundaries'],
   ['offline', 'Offline map', 'Compare the offline map.', 'Switch to Offline Kenya map in Layers. Find the same two points on the simplified map and follow the airspace boundaries across your route.', 'The planned route on the offline Kenya map'],
   ['planner', 'Route planner', 'Test a different wind.', 'Pull out the left panel and open Aircraft & wind. Choose an aircraft and enter the direction the wind comes from. Compare the estimated time with calm air.', 'Route planner with aircraft, wind, waypoints and estimated duration'],
   ['weather', 'Airport weather', 'Read an airport report.', 'Search for Wilson (HKNW) and expand METAR & TAF. Check the observation age and forecast dates before opening the decoder. Watch for expired forecasts.', 'Wilson airport details with an older observation and an expired forecast'],
@@ -20,9 +20,10 @@ function showStep(index) {
     byId('map-credit').hidden = file !== 'satellite';
     byId('study-credit').hidden = file === 'satellite';
     screen.alt = description;
-    screen.src = './screens/' + file + '.png';
+    const original = './screens/' + file + '.png';
+    screen.src = file === 'satellite' ? './screens/satellite-preview.webp' : original;
     const preview = document.querySelector('.phone');
-    preview.href = screen.src;
+    preview.href = original;
     preview.setAttribute('aria-label', description + '. Open full size in a new tab');
   }
   byId('previous').disabled = index === 0;

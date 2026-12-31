@@ -244,3 +244,8 @@ nav .brand{justify-content:flex-start}
   .actions .button{width:100%}
   #steps .actions .button{width:auto}
 }
+
+.platform-actions{gap:.7rem 1rem}
+.desktop-study{margin:1.5rem 0;max-width:640px}
+.desktop-study img{display:block;width:100%;height:auto;border:1px solid #7290a6;border-radius:8px}
+.desktop-study figcaption{margin-top:.5rem}

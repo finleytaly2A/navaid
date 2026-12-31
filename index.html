@@ -31,10 +31,10 @@
 <div class="copy">
 <div id="intro">
 <div class="tag"><span></span> Kenya · Flight training</div>
-<h1>Plan a flight<br><em>over Kenya.</em></h1>
+<h1>Plan a practice flight<br><em>over Kenya.</em></h1>
 <p>Explore airfields, trace a practice route and see how the wind changes your flight time.</p>
-<div class="actions"><a class="button" href="./app/">Open web app <span aria-hidden="true">→</span></a><a href="./guide.html" data-start>Take the app tour</a></div>
-<div class="note">For education and simulation only. Try route planning, OpenStreetMap and six-hour surface forecasts in the web preview. Live METAR, TAF and SIGMET reports are available in the installed test apps. <a href="./guide.html#satellite">How to see satellite imagery →</a></div>
+<div class="actions platform-actions"><a class="button" href="./downloads.html#windows">Download for Windows</a><a class="button" href="./downloads.html#linux">Download for Ubuntu</a><a href="./app/">Try in browser →</a></div>
+<div class="note">For education and simulation only. <a href="./guide.html" data-start>Take the app tour →</a></div>
 </div>
 <div id="steps" hidden>
 <button class="back" id="close-tour">← Overview</button>
@@ -51,8 +51,8 @@
 <g stroke="#1976d2" stroke-width="4" fill="white"><circle cx="118" cy="406" r="7"/><circle cx="572" cy="137" r="7"/></g>
 <path fill="#1268bc" transform="translate(509 165) rotate(66) scale(1.2)" d="M0-24Q4-23 3-6L19 5V9L3 5 2 16 8 21V24L0 22 -8 24V21L-2 16 -3 5 -19 9V5L-3-6Q-4-23 0-24"/>
 </svg>
-<a class="phone" href="./screens/satellite.png" target="_blank" rel="noopener" aria-label="Satellite map with simulated practice route. Open full size in a new tab"><img id="screen" src="./screens/satellite.png" alt="NavAid showing a simulated route from WP1 to WP2 over satellite imagery of Kenya" width="1080" height="2400" fetchpriority="high"></a>
-<figcaption>Android preview <span> / </span> <strong id="caption">Satellite view</strong>
+<a class="phone" href="./screens/satellite.png" target="_blank" rel="noopener" aria-label="Satellite map with simulated practice route. Open full size in a new tab"><img id="screen" src="./screens/satellite-preview.webp" alt="NavAid showing a simulated route from WP1 to WP2 over satellite imagery of Kenya" width="1080" height="2400" fetchpriority="high"></a>
+<figcaption>Earlier Android build <span> / </span> <strong id="caption">Satellite view</strong>
 <small id="map-credit">Esri, Vantor, Earthstar Geographics and the GIS User Community</small>
 <small id="study-credit" hidden>Historical study example</small>
 </figcaption>
@@ -66,21 +66,6 @@
 <div><div class="tag">02 / Plan</div><h3>Build a route</h3><p>Move a waypoint and compare the new distance and track. Switch to the bundled map to keep practising offline.</p><a href="./guide.html#route">Draw your first leg →</a></div>
 <div><div class="tag">03 / Review</div><h3>Compare each leg</h3><p>Try a different wind, review your navigation log and export a PDF to discuss with your instructor.</p><a href="#wind-lesson">Try the wind lesson ↓</a></div>
 </div></section>
-<div class="sky"><section id="tablet" aria-labelledby="tablet-title">
-<div>
-<div class="tag"><span></span> Android tablet preview</div>
-<h2 id="tablet-title">A closer look at Mombasa</h2>
-<p>Find Moi International Airport on the satellite map. Can you trace its runways and spot where the city meets the coast?</p>
-<p><a href="./guide.html#satellite">Explore satellite view on your device →</a></p>
-</div>
-<figure>
-<a class="tablet-frame" href="./screens/tablet.png" target="_blank" rel="noopener" aria-label="Open the full-size tablet map in a new tab">
-<img src="./screens/tablet.png" width="2560" height="1600" loading="lazy" alt="NavAid satellite map centred on Moi International Airport (HKMO) near Mombasa">
-</a>
-<figcaption><a href="./screens/tablet.png" target="_blank" rel="noopener">View full size</a>
-<small>Esri, Vantor, Earthstar Geographics and the GIS User Community</small></figcaption>
-</figure>
-</section></div>
 <div class="night"><section id="wind-lesson">
 <div><div class="tag">Interactive lesson</div><h2>What does a headwind cost you?</h2>
 <p>Imagine a 60 NM leg at 100 kt true airspeed. Pick a wind and watch the groundspeed and flight time change.</p>
@@ -111,18 +96,33 @@
 <small>Illustrative exercise only. No live flight data.</small>
 </article>
 </section></div>
+<div class="sky"><section id="tablet" aria-labelledby="tablet-title">
+<div>
+<div class="tag"><span></span> Earlier Android tablet build</div>
+<h2 id="tablet-title">A closer look at Mombasa</h2>
+<p>Find Moi International Airport on the satellite map. Can you trace its runways and spot where the city meets the coast?</p>
+<p><a href="./guide.html#satellite">Explore satellite view on your device →</a></p>
+</div>
+<figure>
+<a class="tablet-frame" href="./screens/tablet.png" target="_blank" rel="noopener" aria-label="Open the full-size tablet map in a new tab">
+<img src="./screens/tablet-preview.webp" width="2560" height="1600" loading="lazy" alt="NavAid satellite map centred on Moi International Airport (HKMO) near Mombasa">
+</a>
+<figcaption><a href="./screens/tablet.png" target="_blank" rel="noopener">View full size</a>
+<small>Esri, Vantor, Earthstar Geographics and the GIS User Community</small></figcaption>
+</figure>
+</section></div>
 <section id="faq"><h2>Common questions</h2>
 <details open><summary>Can I use NavAid for a real flight?</summary>No. NavAid is for education and simulation only. It is not an approved EFB or navigation system. Consult current official AIP publications, NOTAMs, weather briefings and aeronautical charts.</details>
-<details><summary>Why does my map look different from the phone preview?</summary>The phone shows Android’s built-in satellite imagery. Web, Windows and Linux start with street maps. <a href="./guide.html#satellite">See the satellite controls for your device</a>.</details>
+<details><summary>Why does my map look different from the phone preview?</summary>The satellite screenshots show an earlier Android test build. Current Android, web, Windows and Linux builds start with street maps. <a href="./guide.html#satellite">See the satellite controls for your device</a>.</details>
 <details><summary>Can I study offline?</summary>Use the bundled Kenya map, study snapshots and saved routes. Satellite imagery, online map tiles and new weather reports need internet access.</details>
 <details><summary>Does NavAid show live NOTAMs?</summary>NavAid links to KCAA and helps you read a pasted notice. It does not retrieve or verify live NOTAMs.</details>
 <details><summary>What does wind FROM mean?</summary>Enter the true direction the wind comes from. For a track of 090° true, wind from 090° is a headwind.</details>
 <details><summary>Where are my plans saved?</summary>Saved routes, waypoints and airport notes stay on your device or browser profile. Clearing app data can remove them. This website uses no analytics or account sign-in.</details>
 </section>
-<section id="downloads"><div><div class="tag">Release status</div><h2>Try NavAid in your browser</h2>
-<p>Try the <a href="./app/">web app</a> in preview or check <a href="./downloads.html#desktop">Windows and Linux requirements</a>. Android is in private testing.</p>
-<div class="actions"><a class="button" href="./downloads.html">Check availability →</a><a href="./downloads.html#history">Release notes</a></div>
-<p>Have a question? Visit <a href="./support.html">NavAid support</a> or email <a href="mailto:talianfinley@gmail.com">talianfinley@gmail.com</a>. Read our <a href="./privacy.html">privacy policy</a>.</p></div>
+<section id="downloads"><div><div class="tag">Release status</div><h2>Practise on your computer</h2>
+<p>Use the desktop planner to place practice waypoints on the Kenya map. Switch to the bundled map to study offline, or open the browser preview for a quick lesson.</p>
+<div class="actions"><a class="button" href="./downloads.html">Get the desktop app →</a><a href="./downloads.html#history">Release notes</a></div>
+<p>Have a question? Visit <a href="./support.html">NavAid support</a> or email <a href="mailto:talianfinley@gmail.com">talianfinley@gmail.com</a>. Read our <a href="./privacy.html">privacy policy</a>.</p></div><figure class="desktop-study"><img src="./screens/desktop-planner.webp" width="640" height="360" loading="lazy" alt="Linux route planner showing the waypoint panel beside the offline Kenya airspace map"><figcaption>Linux route planner · Offline Kenya map</figcaption></figure>
 </section>
 <section id="developer" aria-labelledby="developer-title">
 <h2 id="developer-title">Meet the Developer</h2>
@@ -137,7 +137,7 @@
 <p>That belief led him to create NavAid. To connect aviation theory with flying practice, NavAid gives student pilots and experienced aviators a way to visualize routes, runway orientations, terrain and surrounding airspace as they study a flight.</p>
 <p>By bringing aviation and technology together, Finley aims to make flight planning more accessible and help pilots build situational awareness and confidence through practice.</p>
 <p>His vision for NavAid is to transform the way pilots learn, plan and visualize flight.</p>
-<a href="./support.html#feedback">Share feedback →</a>
+<a href="./support.html#feedback">Send pilot feedback →</a>
 </div>
 </div>
 </section>
